@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sara Ramírez — Software Developer in Training</title>
+<meta name="description" content="Portfolio de Sara Ramírez, Software Developer in Training. Aprendiendo, construyendo y explorando el lado creativo de la tecnología.">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ░░░ CUSTOM CURSOR ░░░ -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-star" id="cursorStar">
+  <span class="cursor-star-emoji">✦</span>
+</div>
+
+<!-- ░░░ NAV ░░░ -->
+<nav class="navbar" id="navbar">
+  <div class="logo">
+    <img src="logo.png" alt="Saris Dev Logo" class="nav-logo-img">
+  </div>
+  <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about" data-cursor="big">ABOUT ME</a></li>
+    <li><a href="#skills" data-cursor="big">SKILLS</a></li>
+    <li><a href="#projects" data-cursor="big">PROJECTS</a></li>
+    <li><a href="#journey" data-cursor="big">FUTURE</a></li>
+    <li><a href="#contact" class="nav-cta" data-cursor="big">CONTACT ME</a></li>
+  </ul>
+</nav>
+
+<!-- ░░░ 1. HERO ░░░ -->
+<header class="hero" id="hero">
+  <!-- Mantenemos tus blobs de fondo -->
+  <div class="hero-bg-blobs" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+  </div>
+
+  <div class="hero-inner-wide">
+    <img src="SARA.png" alt="Portada" class="hero-main-cover">
+  </div>
+  
+  <!-- Tus botones pueden ir debajo de la imagen -->
+  <div class="hero-buttons">
+    <a href="#projects" class="btn btn-primary">ver proyectos →</a>
+    <a href="#contact" class="btn btn-secondary">contáctame ♡</a>
+  </div>
+</header>
+<main>
+
+<!-- ░░░ 2. ABOUT ME ░░░ -->
+<section class="about" id="about">
+  <div class="washi washi-top" aria-hidden="true"></div>
+
+  <div class="about-grid reveal">
+    <div class="about-tape tape-1" aria-hidden="true"></div>
+
+    <div class="about-photo-stack">
+      <div class="scrap-photo rotate-1">
+        <div class="scrap-photo-inner photo-fill-1">
+          <img src="IMG_1127.JPG" alt="fotopersonal">
+        </div>
+        <span class="scrap-caption">This is me ✿</span>
+      </div>
+      <img src="heart.png" alt="Corazón decorativo" class="sticker heart-sticker">
+      <img src="star.png" alt="Estrellas decorativas" class="sticker star-sticker">
+      <div class="scrap-note">
+        <p>"código + música = felicidad"</p>
+      </div>
+    </div>
+
+    <div class="about-copy">
+      <p class="section-kicker">// About me</p>
+      <h2 class="section-title">Un poquito<br>de mi historia</h2>
+      <p class="about-paragraph">
+        Soy <strong>Sara</strong>, estudiante de desarrollo de software y una increible
+        aprendiz de todo lo que tenga botones, bugs y buen diseño. Me encuentro en
+        formación tecnica con Campuslands, construyendo proyectos pequeños que algún día
+        quiero hacer crecer.
+      </p>
+      <p class="about-paragraph">
+        Me apasiona aprender cosas nuevas, resolver problematicas reales mediante razonamiento y encontrarle el lado creativo a la tecnología ~ porque
+        sí, el código también puede tener personalidad. 
+      </p>
+      <div class="about-tags">
+        <span class="tag">Adaptable</span>
+        <span class="tag">Colaborativa</span>
+        <span class="tag">Aprendizaje rápido</span>
+        <span class="tag">Creativa</span>
+        <span class="tag">Comunicación asertiva</span>
+        <span class="tag">Resolver problemas</span>
+        <span class="tag">Organizada</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░░ 3. SKILLS ░░░ -->
+<section class="skills" id="skills">
+  <div class="skills-inner reveal">
+    <p class="section-kicker center">// Mi cajita de herramientas</p>
+    <h2 class="section-title center">Skills & Techologies</h2>
+    <p class="section-sub center"> Gracias a ellos mis proyectos son realidad ✦</p>
+
+    <div class="skills-container">
+      <div class="skill-card">
+        <img src="html.png" alt="HTML" class="skill-logo">
+        <p class="skill-name">HTML</p>
+      </div>
+      
+      <div class="skill-card">
+        <img src="css.png" alt="CSS" class="skill-logo">
+        <p class="skill-name">CSS</p>
+      </div>
+    
+      <div class="skill-card">
+        <img src="javascript.png" alt="JavaScript" class="skill-logo">
+        <p class="skill-name">JavaScript</p>
+      </div>
+      <div class="skill-card">
+        <img src="scrum.png" alt="Scrum" class="skill-logo">
+        <p class="skill-name">Scrum</p>
+      </div>
+      <div class="skill-card">
+        <img src="git.png" alt="git" class="skill-logo">
+        <p class="skill-name">Git</p>
+      </div>
+      <div class="skill-card">
+        <img src="github.png" alt="Github" class="skill-logo">
+        <p class="skill-name">GitHub</p>
+      </div>
+      <div class="skill-card">
+        <img src="python.png" alt="python" class="skill-logo">
+        <p class="skill-name">Python</p>
+      </div>
+  </div>
+</section>
+<!-- ░░░ 4. PROJECTS ░░░ -->
+<section class="projects" id="projects">
+    <img src="degradado.png" class="section-bg" alt="">
+
+  <div class="projects-inner">
+    <p class="section-kicker center reveal">// mi cuadernito de proyectos</p>
+    <h2 class="section-title center reveal">Proyectos</h2>
+    <p class="section-sub center reveal">Proyecto hechos realidad</p>
+
+    <div class="polaroid-board">
+
+      <article class="polaroid polaroid-1 reveal">
+        <div class="polaroid-photo ph-1">
+          <img src="uber.png" alt="Logo uber paws" class="project-logo">
+        </div>
+        <h3 class="polaroid-title">UBER PAWS</h3>
+        <p class="polaroid-desc">App de transporte para mascotas, cuenta con personalización de perfil.</p>
+        <div class="polaroid-tech">
+          <span>PYTHON</span><span>SCRUM</span>
+        </div>
+        <a href="https://github.com/Jhonayker777/UberPaw-.git" class="polaroid-link">ver en GitHub ↗</a>
+      </article>
+
+      <article class="polaroid polaroid-2 reveal">
+        <div class="polaroid-photo ph-2">
+          <img src="kiddo.png" alt="Logo kiddo" class="project-logo">
+        </div>
+        <h3 class="polaroid-title">KIDDO ROUTES</h3>
+        <p class="polaroid-desc">App de control de rutas escolares, con consumo de api del clima para una mejor experiencia.</p>
+        <div class="polaroid-tech">
+          <span>JS</span><span>API</span><span>CSS</span><span>HTML</span>
+        </div>
+        <a href="https://github.com/whoissarisss/KIDDOROUTESBYSARISSS.git" class="polaroid-link">ver en GitHub ↗</a>
+      </article>
+
+      <article class="polaroid polaroid-3 reveal">
+        <div class="polaroid-photo ph-3">
+          <img src="patitas.webp" alt="Logo patitas felices" class="project-logo">
+        </div>
+        <h3 class="polaroid-title">PATITAS FELICES</h3>
+        <p class="polaroid-desc">Plataforma web que conecta a animales rescatados con familias amorosas que quieren darles un hogar.</p>
+        <div class="polaroid-tech">
+          <span>HTML</span><span>CSS</span><span>GitHub</span>
+        </div>
+        <a href="https://github.com/Jhonayker777/Fundacion-patitas-Felices.git" class="polaroid-link">ver en GitHub ↗</a>
+      </article>
+
+      <article class="polaroid polaroid-4 reveal">
+        <div class="polaroid-photo ph-4">
+          <img src="isaris.png" alt="Logo Coffee Shop Isaris" class="project-logo">
+        </div>
+        <h3 class="polaroid-title">COFFEE SHOP ISARIS</h3>
+        <p class="polaroid-desc">Pagina web de cafeteria con respectivo catalogo de bebidas con sistema de carrito de compras.</p>
+        <div class="polaroid-tech">
+          <span>JS</span><span>LocalStorage</span><span>CSS</span><span>HTML</span>
+        </div>
+        <a href="https://github.com/isaguvi2611-del/isaris.git" class="polaroid-link">ver en GitHub ↗</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ░░░ 5. LEARNING JOURNEY ░░░ -->
+<section class="journey" id="journey">
+  <div class="journey-inner">
+    <p class="section-kicker center reveal">// mi camino hasta aquí</p>
+    <h2 class="section-title center reveal">Learning journey</h2>
+
+    <div class="journey-path">
+      <div class="journey-line" aria-hidden="true"></div>
+
+      <div class="journey-stop reveal">
+        <div class="journey-card">
+          <span class="journey-year">Enero 2026</span>
+          <h3>Campuslands</h3>
+          <p>Inicio mi formación intensiva en desarrollo de software — mi primer "hola mundo".</p>
+        </div>
+        <span class="journey-dot"><img src="moñito.png" alt=""></span>
+      </div>
+
+      <div class="journey-stop journey-stop-right reveal">
+        <div class="journey-card">
+          <span class="journey-year">Abril y Mayo 2026</span>
+          <h3>Primeros proyectos</h3>
+          <p>HTML, CSS y JavaScript empiezan a tener sentido. Primeros bugs, primeras victorias.</p>
+        </div>
+        <span class="journey-dot"><img src="patita.png" alt=""></span>
+      </div>
+
+      <div class="journey-stop reveal">
+        <div class="journey-card">
+          <span class="journey-year"> Actualmente</span>
+          <h3>Fortalecimiento en IA</h3>
+          <p>Sigo construyendo, aprendiendo y conectando piezas — llenandome de conceptos clave.</p>
+        </div>
+        <span class="journey-dot"><img src="corazon.png" alt=""></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░░ 6. CONTACT ░░░ -->
+<section class="contact" id="contact">
+  <img src="degradado.png" class="section-bg" alt="">
+
+  <div class="contact-blob" aria-hidden="true"></div>
+
+  <div class="contact-inner reveal">
+    <p class="section-kicker center">// ¿Hablamos?</p>
+    <h2 class="section-title center">Contáctame</h2>
+    <p class="section-sub center">¿Proyecto, idea, café virtual o simplemente decir hola? aquí estoy.</p>
+
+    <div class="contact-grid">
+      <form class="contact-form" id="contactForm">
+        <label class="form-field">
+          <span>Your name</span>
+          <input type="text" name="name" placeholder="ej. Ana López" required>
+        </label>
+        <label class="form-field">
+          <span>Your email</span>
+          <input type="email" name="email" placeholder="ej. ana@correo.com" required>
+        </label>
+        <label class="form-field">
+          <span>Your message</span>
+          <textarea name="message" rows="4" placeholder="Cuéntame tu idea" required></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary form-submit">
+          Send message <span class="btn-icon">✉</span>
+        </button>
+        <p class="form-status" id="formStatus" aria-live="polite"></p>
+      </form>
+
+      <div class="contact-socials">
+        <p class="socials-label">Encuéntrame en:</p>
+        <a href="https://github.com/whoissarisss" class="social-pill">
+          <span class="social-icon"><img src="github.png" alt=""></span>
+          <span>GitHub</span>
+        </a>
+        <a href="#" class="social-pill">
+          <span class="social-icon"><img src="linkedin.png" alt=""></span>
+          <span>LinkedIn (Proximamente)</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ░░░ 7. FOOTER ░░░ -->
+<footer class="site-footer">
+  <div class="footer-tape" aria-hidden="true"></div>
+  <p class="footer-quote">Made with coffee, pastel colors and lots of debugging <span class="heart">♡</span></p>
+  <p class="footer-credit">© 2026 Sara Ramírez — hecho con amor ✦</p>
+  <a href="#hero" class="back-to-top" aria-label="Volver arriba">↑</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
